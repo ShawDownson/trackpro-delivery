@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrackPro — Delivery Tracking</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><a class="brand" href="/">▣ Track<span>Pro</span><small>FAST. RELIABLE. ALWAYS.</small></a>
+<nav><a href="#track">Track package</a><a href="#about">About</a><button class="navbtn" id="adminOpen">Admin login</button></nav></header>
+<section class="hero"><div class="hero-inner"><div><p class="eyebrow">DELIVERY, MADE TRANSPARENT</p><h1>Know where your package is.</h1><p class="sub">Track your shipment from pickup to delivery with clear, timely updates.</p>
+<form id="trackForm" class="search"><input id="trackCode" placeholder="Enter your tracking number" required><button>Track package →</button></form><p class="tiny">Example: TP260101A1B2C3D4</p></div><div class="hero-art">📦<div class="route">● ━━━━━━━━ ◉ ━━━━━━━━ ●</div><b>On its way to you</b><small>TrackPro Express</small></div></div></section>
+<main id="track"><section id="trackingResult" class="result empty"><div class="bigicon">⌕</div><h2>Your delivery updates, all in one place</h2><p>Enter your tracking number above to see the latest shipment status.</p></section>
+<section id="about" class="features"><article><b>01</b><h3>Clear tracking</h3><p>Follow each shipment milestone from order creation to delivery.</p></article><article><b>02</b><h3>Useful updates</h3><p>Receive shipment notifications when contact details are provided.</p></article><article><b>03</b><h3>Reliable records</h3><p>Shipment history is securely stored for your tracking reference.</p></article></section></main>
+<footer>© <span id="year"></span> TrackPro · Fast. Reliable. Always.</footer>
+
+<div class="modal" id="adminModal"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="loginPane"><p class="eyebrow">STAFF ACCESS</p><h2>Administrator login</h2><form id="loginForm"><label>Email<input type="email" id="adminEmail" required autocomplete="username"></label><label>Password<input type="password" id="adminPassword" required autocomplete="current-password"></label><button class="full">Sign in securely</button><p class="muted" id="loginMessage"></p></form></div>
+<div id="adminPane" hidden><div class="admin-head"><div><p class="eyebrow">CONTROL CENTRE</p><h2>Shipment dashboard</h2></div><button class="outline" id="logout">Sign out</button></div>
+<form id="createForm" class="admin-form"><h3>Create a shipment</h3><div class="two"><label>Customer name<input id="cName"></label><label>Customer email<input type="email" id="cEmail"></label><label>Phone for SMS<input id="cPhone" placeholder="+234..."></label><label>WhatsApp number<input id="cWhatsapp" placeholder="+234..."></label><label>Courier<input id="cCourier" value="TrackPro Express"></label><label>Estimated delivery<input id="cEta" type="datetime-local"></label><label class="wide">Delivery address<input id="cAddress"></label><label class="wide">First update<input id="cNote" placeholder="Shipment information received"></label></div><button>Create shipment & generate tracking number</button><p class="muted" id="createMessage"></p></form>
+<h3>Existing shipments</h3><div id="shipmentList" class="shipment-list"></div></div></div></div>
+<script src="/app.js" defer></script>
+</body></html>
